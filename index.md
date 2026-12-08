@@ -4,9 +4,15 @@ title: Blueprint Comparison
 ---
 # Carleton University Library
 ## An Archaeological Comparison of Three Building Phases
-This project examines three blueprints from different periods of the library’s history. The plans are treated as archaeological evidence that shows how the building changed and how people used its spaces.
-## Research Question
-**How did changes to the library’s design reflect changing needs, technology, and patterns of use?**
+This project examines the eras of blueprints and floor plans belonging to the campus library 
+## Research Question and its evolution 
+** The study of these blueprints had not much interest in the evolution of the building itself but in the actual evolution of the blueprints
+#  reason for switching up so much in my research 
+* Getting a hold of these blueprints was somewhat difficult, as finding who to talk to and requesting access to them was unclear. Furthermore, I did not know what they were in access to give me. And so, my Research question really was on the table to change, which it did multiple times.
+* One the biggest ones that I had gravitated to was the previously mentioned evolution of the blueprint style itself, analysing these examples of material, style, systems to put into place and rise of ditigal work can be seen in there evotlion from the 1960,1980s and finally the 21st century.
+* however, it was clear that this was only my obsevation of my own with more of hisotircal research with secondary sources as guide. it seem that could not fit this idea in any of the exrsices of the course that I could use in this. 
+## The final research Question
+* Focusing only on the blueprints of the second floor, how has electircy been placed in the layout of that part of the building? More specifically intentiality and possible connection to seating. 
 ## Building Timeline
 | Period | Date | Main Features |
 |---|---|---|
@@ -35,70 +41,3 @@ These interpretations should be compared with photographs, renovation records, a
 ## Conclusion
 The three blueprints provide evidence of how the library’s design and use changed over time. They show that buildings can reveal information about society, technology, education, and access.
 ## Sources
-- Add your blueprint sources here.
-- Add university archives or library history sources here.
-- Add the dates you accessed online sources here.
-3. _layouts/default.html
-html
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | {{ site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-</head>
-<body>
-  <main>
-    {{ content }}
-  </main>
-</body>
-</html>
-4. assets/style.css
-css
-
-
-body {
-  margin: 0;
-  background: #f3f0e8;
-  color: #252525;
-  font-family: Georgia, serif;
-  line-height: 1.6;
-}
-main {
-  max-width: 950px;
-  margin: auto;
-  padding: 40px 22px;
-  background: white;
-  min-height: 100vh;
-}
-h1, h2, h3 {
-  color: #17324d;
-}
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 20px 0;
-}
-th, td {
-  border: 1px solid #b8c2c9;
-  padding: 10px;
-  vertical-align: top;
-}
-th {
-  background: #dbe8ef;
-}
-img {
-  display: block;
-  max-width: 100%;
-  margin: 15px auto 35px;
-  border: 4px solid #dbe8ef;
-  box-shadow: 0 3px 10px #aaa;
-}
-blockquote {
-  border-left: 5px solid #d19a35;
-  padding-left: 15px;
-  font-style: italic;
-}
