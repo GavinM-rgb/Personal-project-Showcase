@@ -10,11 +10,61 @@ My original research question focused on the evolution of the library building. 
 Obtaining the blueprints was difficult because it was unclear who to contact and what materials would be available. As a result, my research question changed several times.
 One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and twenty-first century show differences in materials, drawing styles, planning systems, and the development of digital design.
 However, this interpretation was mainly based on my own observations. I also realized that it did not fit well with the course exercises I needed to complete. I therefore narrowed my topic to a specific feature that could be compared across all three blueprints.
+Another small problem is of which of the <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/2145719a-e6d8-458a-9670-c52b85766e9f" />
+prints I have access to had led to this result. I have mix up of both floor plans and contrustirion blueprints. However for the final question of research it will include both of these types. 
 ## Final Research Question
 **Focusing on the second floor of the library, how was electricity incorporated into the layout during each period, and what might the placement of electrical features suggest about seating, movement, and intended use?**
-## Method
+# Method
 I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints. I will then examine whether these features appear to be connected to desks, seating areas, study spaces, walls, or pathways.
 Because blueprints show planned designs rather than every change that actually occurred, my interpretations will be presented as possibilities rather than confirmed facts.
+
+
+## legend 
+* An important understanding of how outlets are displayed is important to understand how they are on blueprints. The following legend has are the basic electrical outlet circles that would show where they are on that blueprint:  
+!<img width="116" height="230" alt="Screenshot 2026-12-08 122520" src="https://github.com/user-attachments/assets/cb253b25-4249-4bab-ad6e-fe7cd00fcd2d" />
+* now, these are really the standard setup of blueprints using the standard use of CAD format (the standard blueprint system). This way, anyone viewing this through this format has a standard understanding of what is represented.
+
+
+## Oldest Blueprint 
+* The reason why I showcase the electrical of the 1st floor is that, out of the tunnel level of the library, it is due to its connection with the oldest set of blueprints I had access  to. These blueprints from the 1960s are quite different from the rest of the data I have. Firstly, the fact that it is not made in the  CAD format, means that the electrical legend does not necessarily work aswell as it would for the others. But from what can be gathered from what is described on the print, the filled-in black circles as the outlets. Getting out of this, it seems that traditional way of displaying outlets is through the use of a small circle. Furthermore, though the focus is on the second floor, I do not have the electrical plans for the second floor from this period i could speculate that of course that no changes to the electrical second-floor arrangement, since this is the reason why 1st floor prints existed,  but I do not really know.  
+
+#
+!<img width="622" height="415" alt="Screenshot 2026-12-08 130503" src="https://github.com/user-attachments/assets/72c2295e-693d-4df6-9ad0-61ebd7923292" />
+
+* Though, again, a very much branch off of what is the main focus, two things can be established from the print. The first is where the outlets are. Though a lot of these outlets are said to be removed on the print it does show a consrieable amount in the most open space in that level. A considerable correlation to which later one shows that electrical placement of them within seating arrangements and study areas to which are open. Secondly, a little more speculative is the fact of the lack of outlets in the level itself. this is combined with the new placements of the new and to-be-removed outlets that make up the level.
+* The following extension plan of level 1 of the build in 1989 shows the following:
+
+#
+!<img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/20d5c74c-49da-44de-a6d1-4e2012fc0a5f" />
+
+* What is shown clearly of this expansion was not only a massive undertaking of electrical setup of outlets and wire placement across that level to which was not seen in the orginal 1960s building blueprints. furthemore, the connection that the elctical placement has been shown to be in the placement of open spaces. Here it seems that most of the extension of 1st floor was done to have massive open. But nonetheless, this continuity is still seen in how it is made
+
+## Second Floor blueprints 
+
+* Moving on with the second floor layout and with 1989 blueprints. With the establishment made  that open space has a correlation with the placement of electrical outlets, can that be seen in the second floor? Here is the following second floor consturction plan:
+
+
+!<img width="752" height="818" alt="Screenshot 2026-12-08 140611" src="https://github.com/user-attachments/assets/55351197-ce3f-412a-bc06-ccf112467e0c" />
+
+Again, this grid-like pattern shows up in this open space 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Building Timeline
 | Period | Date | Main Features |
 |---|---|---|
