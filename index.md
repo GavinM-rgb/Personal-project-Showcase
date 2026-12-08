@@ -13,7 +13,7 @@ However, this interpretation was mainly based on my own observations. I also rea
 Another small problem is of which of the <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/2145719a-e6d8-458a-9670-c52b85766e9f" />
 prints I have access to had led to this result. I have mix up of both floor plans and contrustirion blueprints. However for the final question of research it will include both of these types. 
 ## Final Research Question
-**Focusing on the second floor of the library, how was electricity incorporated into the layout during each period, and what might the placement of electrical features suggest about seating, movement, and intended use?**
+**Focusing on the second floor of the library, how was electricity implemented in the seating does it have any corrlation with open seating or closed, boxed-in rooms 
 # Method
 I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints. I will then examine whether these features appear to be connected to desks, seating areas, study spaces, walls, or pathways.
 Because blueprints show planned designs rather than every change that actually occurred, my interpretations will be presented as possibilities rather than confirmed facts.
@@ -82,7 +82,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 
 
-## Building Timeline
+## Graph of ELecturcal plugs and 
 | Period | Date | Main Features |
 |---|---|---|
 | Phase 1 | Add date | Early electrical layout and second-floor design |
