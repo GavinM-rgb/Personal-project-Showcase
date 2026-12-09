@@ -125,6 +125,9 @@ from the question I asked myself, " Using only electrical blueprints, can I see 
 
 * from open tables in the libarary being movable around easily and modular in their design and with the trough system being very module in setting up etircal, their seems to be a connection to shows that the designer or planner of the libary and speifcally the 2nd extension want it to be much more open and accessible and modular in its design. 
 
+## a sumwhat acrruate display of these troughs on the new 2024 floor plan
+
+!<img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
 
 
 
