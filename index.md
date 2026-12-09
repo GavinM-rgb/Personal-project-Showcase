@@ -89,7 +89,14 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## A correction on the result 
 
-* However, one major in calculating the numbers is missing. In the electrical construction map, it has these large black lines branching off across that level. These are Troughs. Firstly, I had thought they were wire molds as they resemble the previous wire molds depicted in that blueprint from the 1960s; however, what is described on the piece of paper shows that these are troughs which are often placed underneath the floor concrete, having to be specifically planned out where they go.  These act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, it shows a major correlation just visually with an open-ended design as they fit almost directly within the nearest open floor tables across the whole level. However, looking just at the numbers, it shows this:  
+* However, one major in calculating the numbers is missing. In the electrical construction map, it has these large black lines branching off across that level. These are Troughs. Firstly, I had thought they were wire molds as they resemble the previous wire molds depicted in that blueprint from the 1960s; however, what is described on the piece of paper shows that these are troughs which are often placed underneath the floor concrete, having to be specifically planned out where they go.  These act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, it shows a major correlation just visually with an open-ended design as they fit almost directly within the nearest open floor tables across the whole level.
+
+
+## a sumwhat acrruate display of these troughs on the new 2024 floor plan
+
+<img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
+
+* However, looking just at the numbers, it shows this:  
 
 ## Graph of Electrical plugs and area placement now with wiremold included
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
@@ -126,9 +133,6 @@ from the question I asked myself, " Using only electrical blueprints, can I see 
 
 * from open tables in the libarary being movable around easily and modular in their design and with the trough system being very module in setting up etircal, their seems to be a connection to shows that the designer or planner of the libary and speifcally the 2nd extension want it to be much more open and accessible and modular in its design. 
 
-## a sumwhat acrruate display of these troughs on the new 2024 floor plan
-
-<img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
 
 
 
