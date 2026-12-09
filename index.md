@@ -11,7 +11,7 @@ Obtaining the blueprints was difficult because it was unclear who to contact and
 One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and the twenty-first century show differences in materials, drawing styles, planning systems, and the development of digital design.
 However, this interpretation was mainly based on my own observations. I also realized that it did not fit well with the course exercises I needed to complete. I therefore narrowed my topic to a specific feature that could be compared across all three blueprints.
 Another small problem is of which of the <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/2145719a-e6d8-458a-9670-c52b85766e9f" />
-prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final question of research it will include both of these types. 
+prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final research question it will include both of these types. 
 ## Final Research Question
 **Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
@@ -114,7 +114,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 !<img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
 
 
-* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modulare open floor tables now have some kind of eltical outlet or the abiltiy for the libaray to make it out it.  when caculating Cramer's V for this it had droped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed in areas or cubicals that hard to move.
+* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modulare open floor tables now have some kind of eltical outlet or the abiltiy for the libaray to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed in areas or cubicals that hard to move.
 
 
 # what does this mean?
@@ -129,35 +129,5 @@ from the question I asked myself, " Using only electrical blueprints, can I see 
 
 
 
-
-
-
-
-
-
-## Blueprint Evidence
-| Electrical Feature | Phase 1 | Phase 2 | Phase 3 |
-|---|---|---|---|
-| Lighting fixtures | Describe location and pattern | Describe location and pattern | Describe location and pattern |
-| Electrical outlets | Describe number and location | Describe number and location | Describe number and location |
-| Switches or controls | Describe location | Describe location | Describe location |
-| Connection to seating | Explain possible relationship | Explain possible relationship | Explain possible relationship |
-| Changes in circulation | Describe pathways | Describe pathways | Describe pathways |
-| Evidence of technology | Describe visible evidence | Describe visible evidence | Describe visible evidence |
-## Blueprint Images
-### Phase 1
-![First blueprint](assets/images/blueprint-1.jpg)
-### Phase 2
-![Second blueprint](assets/images/blueprint-2.jpg)
-### Phase 3
-![Third blueprint](assets/images/blueprint-3.jpg)
-## Archaeological Interpretation
-The three blueprints can be treated as evidence of different planning phases in the library’s history. Changes in lighting, outlets, and electrical controls may reflect changes in how students were expected to use the second floor.
-For example, electrical outlets placed near rows of desks may suggest that the area was intended for individual study or the use of personal technology. Changes in lighting patterns may indicate the expansion, division, or reorganization of study areas.
-These interpretations should be compared with photographs, renovation records, architectural notes, and other historical sources.
-## Conclusion
-Comparing the electrical features of the three second-floor blueprints may reveal how the library’s spaces were planned for changing forms of study and technology. The blueprints provide evidence not only about the building’s physical design, but also about the activities and behaviours that the designers expected to take place inside it.
-## Sources
-- Add the source and date for Blueprint 1.
 - Add the source and date for Blueprint 2.
 - Add the source and date for Blueprint 3.
