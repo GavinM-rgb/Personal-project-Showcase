@@ -4,16 +4,16 @@ title: Blueprint Comparison
 ---
 # Carleton University Library
 ## An Archaeological Comparison of Three Building Phases
-This project examines three blueprints and floor plans from different periods of Carleton University’s campus library. Rather than focusing only on how the building changed, this project studies how the blueprints themselves represent changing approaches to architectural planning and electrical design.
+* This project examines three blueprints and floor plans from different periods of Carleton University’s campus library. Rather than focusing only on how the building changed, this project studies how the blueprints themselves represent changing approaches to architectural planning and electrical design.
 ## Research Question and Its Evolution
-My original research question focused on the evolution of the library building. However, the research process changed as I learned more about the available blueprints and the challenges of accessing them.
+* My original research question focused on the evolution of the library building. However, the research process changed as I learned more about the available blueprints and the challenges of accessing them.
 Obtaining the blueprints was difficult because it was unclear who to contact and what materials would be available. As a result, my research question changed several times.
 One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and the twenty-first century show differences in materials, drawing styles, planning systems, and the development of digital design.
-However, this interpretation was mainly based on my own observations. I also realized that it did not fit well with the course exercises I needed to complete. I therefore narrowed my topic to a specific feature that could be compared across all three blueprints.
+* However, this interpretation was mainly based on my own observations. I also realized that it did not fit well with the course exercises I needed to complete. I therefore narrowed my topic to a specific feature that could be compared across all three blueprints.
 Another small problem is of which of the <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/2145719a-e6d8-458a-9670-c52b85766e9f" />
 prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final research question it will include both of these types. 
 ## Final Research Question
-**Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
+Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
 I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints. I will then examine whether these features appear to be connected to desks, seating areas, study spaces, walls, or pathways.
 Because blueprints show planned designs rather than every change that actually occurred, my interpretations will be presented as possibilities rather than confirmed facts.
@@ -72,18 +72,20 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 # Calculation summary 
 
-* Using a  Chi-Square test of independence, the connection between these two variables is extremely statistically significant;  in calculation, it equals to X(2) 26.616. 12 is how many more they have than expected if split evenly but closed-in areas have 21 more outlets than open floor tables
 
 ## The following Formula for chi-Square
 
 !<img width="415" height="192" alt="Screenshot 2026-12-09 112720" src="https://github.com/user-attachments/assets/9f469612-6163-4eee-a79c-01f3c75cc433" />
 
+* Using a  Chi-Square test of independence, the connection between these two variables is extremely statistically significant;  in calculation, it equals to X(2) 26.616. 12 is how many more they have than expected if split evenly but closed-in areas have 21 more outlets than open floor tables
 
-* Furthermore, Cramér’s V is 0.529, indicating a strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit decised where you get you are plug. simpley put closed in areas being that of cubicals or hard to move seating had more chances of have plugs near them while floor tables and moving them around had fewer.
+
 
 ## The following Formula for Cramer's V
 
 !<img width="441" height="322" alt="image" src="https://github.com/user-attachments/assets/3d3eef36-7bad-4ddf-83ca-1bca1704e508" />
+
+* Furthermore, Cramér’s V is 0.529, indicating a strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit decised where you get you are plug. simpley put closed in areas being that of cubicals or hard to move seating had more chances of have plugs near them while floor tables and moving them around had fewer.
 
 
 ## A correction on the result 
@@ -100,12 +102,12 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 # Summary of a somewhat accurate picture of the side-by-side plans together 
 
 
-* Using a  Chi-Square test of independence again, the connection  calculated was 6.117, meaning it had dropped significantly to which shows that outlet management is nearly equal to each other  
 
 ## The following Formula for chi-Square
 
 !<img width="407" height="210" alt="Screenshot 2026-12-09 115627" src="https://github.com/user-attachments/assets/eed2e3e8-bf53-456d-b18a-10b03420acd8" />
 
+* Using a  Chi-Square test of independence again, the connection  calculated was 6.117, meaning it had dropped significantly to which shows that outlet management is nearly equal to each other  
 
 
 
