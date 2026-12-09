@@ -10,8 +10,7 @@ title: Blueprint Comparison
 Obtaining the blueprints was difficult because it was unclear who to contact and what materials would be available. As a result, my research question changed several times.
 One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and the twenty-first century show differences in materials, drawing styles, planning systems, and the development of digital design.
 * However, this interpretation was mainly based on my own observations. I also realized that it did not fit well with the course exercises I needed to complete. I therefore narrowed my topic to a specific feature that could be compared across all three blueprints.
-Another small problem is of which of the <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/2145719a-e6d8-458a-9670-c52b85766e9f" />
-prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final research question it will include both of these types. 
+Another small problem is of which of the prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final research question it will include both of these types. 
 ## Final Research Question
 * Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
