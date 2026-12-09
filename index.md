@@ -76,7 +76,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## A correction on the result 
 
-* However, one major in calculating the numbers is missing. in the electrical construction map, its has these large black lines branching off across that level. These are wiremold, and they act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, its shows a major correlation just visually with an open-ended design as it they fit almost directly within the nearest open floor tables across the whole level. However, looking just at the numbers, it shows this:  
+* However, one major in calculating the numbers is missing. in the electrical construction map, its has these large black lines branching off across that level. These are wiremold, and they act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, its shows a major correlation just visually with an open-ended design as it they fit almost directly within the nearest open floor tables across Dthe whole level. However, looking just at the numbers, it shows this:  
 
 ## Graph of Electrical plugs and area placement now with wiremold included
 | Seating type  | Near a outlet | Not Near outlet | Row Total | 
