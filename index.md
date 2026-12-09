@@ -21,7 +21,7 @@ Because blueprints show planned designs rather than every change that actually o
 
 ## legend 
 * An important understanding of how outlets are displayed is important to understand how they are on blueprints. The following legend has are the basic electrical outlet circles that would show where they are on that blueprint:  
-!<img width="116" height="230" alt="Screenshot 2026-12-08 122520" src="https://github.com/user-attachments/assets/cb253b25-4249-4bab-ad6e-fe7cd00fcd2d" />
+<img width="116" height="230" alt="Screenshot 2026-12-08 122520" src="https://github.com/user-attachments/assets/cb253b25-4249-4bab-ad6e-fe7cd00fcd2d" />
 * now, these are really the standard setup of blueprints using the standard use of CAD format (the standard blueprint system). This way, anyone viewing this through this format has a standard understanding of what is represented.
 
 
@@ -29,13 +29,13 @@ Because blueprints show planned designs rather than every change that actually o
 * The reason why I showcase the electrical of the 1st floor is that, out of the tunnel level of the library, it is due to its connection with the oldest set of blueprints I had access  to. These blueprints from the 1960s are quite different from the rest of the data I have. Firstly, the fact that it is not made in the  CAD format, means that the electrical legend does not necessarily work aswell as it would for the others. But from what can be gathered from what is described on the print, the filled-in black circles as the outlets. Getting out of this, it seems that traditional way of displaying outlets is through the use of a small circle. Furthermore, though the focus is on the second floor,Because a second-floor electrical plan from this period was unavailable, the 1960s first-floor plan can only provide contextual information. It cannot establish the electrical arrangement of the second floor.  
 
 #
-!<img width="622" height="415" alt="Screenshot 2026-12-08 130503" src="https://github.com/user-attachments/assets/72c2295e-693d-4df6-9ad0-61ebd7923292" />
+<img width="622" height="415" alt="Screenshot 2026-12-08 130503" src="https://github.com/user-attachments/assets/72c2295e-693d-4df6-9ad0-61ebd7923292" />
 
 * Though, again, a very much branch off of what is the main focus, two things can be established from the print. The first is where the outlets are. Though a lot of these outlets are said to be removed on the print it does show a consrieable amount in the most open space in that level. A considerable correlation to which later one shows that electrical placement of them within seating arrangements and study areas to which are open. Secondly, a little more speculative is the fact of the lack of outlets in the level itself. this is combined with the new placements of the new and to-be-removed outlets that make up the level.
 * The following extension plan of level 1 of the build in 1989 shows the following:
 
 #
-!<img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/20d5c74c-49da-44de-a6d1-4e2012fc0a5f" />
+<img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/20d5c74c-49da-44de-a6d1-4e2012fc0a5f" />
 
 * What is shown clearly of this expansion was not only a massive undertaking of electrical setup of outlets and wire placement across that level to which was not seen in the orginal 1960s building blueprints. furthemore, the connection that the elctical placement has been shown to be in the placement of open spaces. Here it seems that most of the extension of 1st floor was done to have massive open. But nonetheless, this continuity is still seen in how it is made
 
@@ -44,7 +44,7 @@ Because blueprints show planned designs rather than every change that actually o
 * Moving on with the second floor layout and with 1989 blueprints. With the establishment made  that open space has a correlation with the placement of electrical outlets, can that be seen in the second floor? Here is the following second floor consturction plan:
 
 
-!<img width="752" height="818" alt="Screenshot 2026-12-08 140611" src="https://github.com/user-attachments/assets/55351197-ce3f-412a-bc06-ccf112467e0c" />
+<img width="752" height="818" alt="Screenshot 2026-12-08 140611" src="https://github.com/user-attachments/assets/55351197-ce3f-412a-bc06-ccf112467e0c" />
 
 Again, this grid-like pattern shows up in this open space with the electical spacing similar to the on seen in the 1st floor. 
 
@@ -53,7 +53,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 * Now what I did was a comparison at first between the this electrical blueprint within the extension building on the second with the newest modern floor plan of that said area. Now a person could see the fault of comparison between a construction plan made in the 1980s to a floor plan made just in 2024. Well, as I have been told by the staff who gave me access to these prints, they said that the construction plan in the 1980s was one of the latest big renovations of the building in terms of structure and layout, meaning that somewhat minimal change is seen. again I would have loved to use the consturction building plans only for 1980s but there seems to be no plans for seating or any type of furinture  for that era on it. that propably due  to the fact that the seating arangment their or often not fixed and flexible in how they are placed. here though I would like their correlation with electrical plugs. 
 
 # modern floor plan of second floor library. 
-!<img width="1387" height="898" alt="Screenshot 2026-12-08 150338" src="https://github.com/user-attachments/assets/72ea009d-2dcb-41b1-8bf5-512b940f69fa" />
+<img width="1387" height="898" alt="Screenshot 2026-12-08 150338" src="https://github.com/user-attachments/assets/72ea009d-2dcb-41b1-8bf5-512b940f69fa" />
 
 
 # calculating that correlation
@@ -74,7 +74,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## The following Formula for chi-Square
 
-!<img width="415" height="192" alt="Screenshot 2026-12-09 112720" src="https://github.com/user-attachments/assets/9f469612-6163-4eee-a79c-01f3c75cc433" />
+<img width="415" height="192" alt="Screenshot 2026-12-09 112720" src="https://github.com/user-attachments/assets/9f469612-6163-4eee-a79c-01f3c75cc433" />
 
 * Using a  Chi-Square test of independence, the connection between these two variables is extremely statistically significant;  in calculation, it equals to X(2) 26.616. 12 is how many more they have than expected if split evenly but closed-in areas have 21 more outlets than open floor tables
 
@@ -82,7 +82,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## The following Formula for Cramer's V
 
-!<img width="441" height="322" alt="image" src="https://github.com/user-attachments/assets/3d3eef36-7bad-4ddf-83ca-1bca1704e508" />
+<img width="441" height="322" alt="image" src="https://github.com/user-attachments/assets/3d3eef36-7bad-4ddf-83ca-1bca1704e508" />
 
 * Furthermore, Cramér’s V is 0.529, indicating a strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit decised where you get you are plug. simpley put closed in areas being that of cubicals or hard to move seating had more chances of have plugs near them while floor tables and moving them around had fewer.
 
@@ -104,7 +104,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## The following Formula for chi-Square
 
-!<img width="407" height="210" alt="Screenshot 2026-12-09 115627" src="https://github.com/user-attachments/assets/eed2e3e8-bf53-456d-b18a-10b03420acd8" />
+<img width="407" height="210" alt="Screenshot 2026-12-09 115627" src="https://github.com/user-attachments/assets/eed2e3e8-bf53-456d-b18a-10b03420acd8" />
 
 * Using a  Chi-Square test of independence again, the connection  calculated was 6.117, meaning it had dropped significantly to which shows that outlet management is nearly equal to each other  
 
@@ -112,7 +112,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## The following Formula for Cramer's V
 
-!<img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
+<img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
 
 
 * A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modulare open floor tables now have some kind of eltical outlet or the abiltiy for the libaray to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed in areas or cubicals that hard to move.
@@ -128,7 +128,7 @@ from the question I asked myself, " Using only electrical blueprints, can I see 
 
 ## a sumwhat acrruate display of these troughs on the new 2024 floor plan
 
-!<img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
+<img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
 
 
 
