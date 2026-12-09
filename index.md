@@ -83,11 +83,11 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 
 ## Graph of ELecturcal plugs and 
-| Period | Date | Main Features |
-|---|---|---|
-| Phase 1 | Add date | Early electrical layout and second-floor design |
-| Phase 2 | Add date | Changes to lighting, outlets, rooms, or seating |
-| Phase 3 | Add date | Modern electrical planning and updated uses |
+| Seating type  | Near a outlet | Not Near outlet | Row Total | 
+|---|---|---|---| 
+| Closed in areas | 37 | 7 | 44 | 
+| Closed in areas | 13 | 35 | 49 |  
+| Closed in areas | 50 | 42 | 44 |  
 ## Blueprint Evidence
 | Electrical Feature | Phase 1 | Phase 2 | Phase 3 |
 |---|---|---|---|
