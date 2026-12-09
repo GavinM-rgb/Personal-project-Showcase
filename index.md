@@ -50,9 +50,9 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 # finding correlation 
 
-* Now what I did was a comparison at first between the this electrical blueprint within the extension building on the second with the newest modern floor plan of that said area. Now a person could see the fault of comparison between a construction plan made in the 1980s to a floor plan made just in 2024. Well, as I have been told by the staff who gave me access to these prints, they said that the construction plan in the 1980s was one of the latest big renovations of the building in terms of structure and layout, meaning that somewhat minimal change is seen. again I would have loved to use the consturction building plans only for 1980s but there seems to be no plans for seating or any type of furinture  for that era on it. that propably due  to the fact that the seating arangment their or often not fixed and flexible in how they are placed. here though I would like their correlation with electrical plugs. 
+* Now what I did was a comparison at first between the this electrical blueprint within the extension building on the second with the newest modern floor plan of that said area. Now a person could see the fault of comparison between a construction plan made in the 1980s to a floor plan made just in 2024. Well, as I have been told by the staff who gave me access to these prints, they said that the construction plan in the 1980s was one of the latest big renovations of the building in terms of structure and layout, meaning that somewhat minimal change is seen. again I would have loved to use the consturction building plans only for 1980s but there seems to be no plans for seating or any type of furinture  for that era on it. that propably due  to the fact that the seating arangment their or often not fixed and flexible in how they are placed. here though, I would like their correlation with electrical plugs. 
 
-# modern floor plan of second floor library. 
+# modern floor plan of the second-floor library. 
 <img width="1387" height="898" alt="Screenshot 2026-12-08 150338" src="https://github.com/user-attachments/assets/72ea009d-2dcb-41b1-8bf5-512b940f69fa" />
 
 
@@ -92,11 +92,13 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 * However, one major in calculating the numbers is missing. In the electrical construction map, it has these large black lines branching off across that level. These are Troughs. Firstly, I had thought they were wire molds as they resemble the previous wire molds depicted in that blueprint from the 1960s; however, what is described on the piece of paper shows that these are troughs which are often placed underneath the floor concrete, having to be specifically planned out where they go.  These act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, it shows a major correlation just visually with an open-ended design as they fit almost directly within the nearest open floor tables across the whole level.
 
 
-## a sumwhat acrruate display of these troughs on the new 2024 floor plan
+## A somewhat accurate display of these troughs on the new 2024 floor plan
 
 <img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
 
-* However, looking just at the numbers, it shows this:  
+* just by looking at this, it can be seen that the branches of the troughs appear to be in close relation with the open seating arrangements 
+
+* However, it is best to calculate what the correlation is now with the addition of troughs. 
 
 ## Graph of Electrical plugs and area placement now with wiremold included
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
@@ -122,7 +124,21 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 <img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
 
 
-* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modulare open floor tables now have some kind of eltical outlet or the abiltiy for the libaray to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed in areas or cubicals that hard to move.
+* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modulare open floor tables now have some kind of eltical outlet or the abiltiy for the library to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed-in areas or cubicals that hard to move.
+
+
+## just  looking at seating Nearby Troughs 
+
+* just by looking at the seating corrlation with troughs shows a much clearer picture 
+
+## Graph of Electrical plugs and area placement now with wiremold included
+| Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
+|---|---|---|---| 
+| Closed in Areas | 39 | 5 | 44 | 
+| Open Floor Tables | 51 | 0 | 51 |  
+| Total Column | 90 | 5 | 95 |  
+
+
 
 
 # what does this mean?
