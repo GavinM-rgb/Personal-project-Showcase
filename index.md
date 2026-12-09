@@ -13,7 +13,7 @@ One possible direction was to study the evolution of blueprint styles. The bluep
 Another small problem is of which of the <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/2145719a-e6d8-458a-9670-c52b85766e9f" />
 prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final research question it will include both of these types. 
 ## Final Research Question
-Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
+* Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
 I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints. I will then examine whether these features appear to be connected to desks, seating areas, study spaces, walls, or pathways.
 Because blueprints show planned designs rather than every change that actually occurred, my interpretations will be presented as possibilities rather than confirmed facts.
@@ -51,7 +51,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 # finding correlation 
 
-*Now what I did was a comparison at first between the this electrical blueprint within the extension building on the second with the newest modern floor plan of that said area. Now a person could see the fault of comparison between a construction plan made in the 1980s to a floor plan made just in 2024. Well, as I have been told by the staff who gave me access to these prints, they said that the construction plan in the 1980s was one of the latest big renovations of the building in terms of structure and layout, meaning that somewhat minimal change is seen. again I would have loved to use the consturction building plans only for 1980s but there seems to be no plans for seating or any type of furinture  for that era on it. that propably due  to the fact that the seating arangment their or often not fixed and flexible in how they are placed. here though I would like their correlation with electrical plugs. 
+* Now what I did was a comparison at first between the this electrical blueprint within the extension building on the second with the newest modern floor plan of that said area. Now a person could see the fault of comparison between a construction plan made in the 1980s to a floor plan made just in 2024. Well, as I have been told by the staff who gave me access to these prints, they said that the construction plan in the 1980s was one of the latest big renovations of the building in terms of structure and layout, meaning that somewhat minimal change is seen. again I would have loved to use the consturction building plans only for 1980s but there seems to be no plans for seating or any type of furinture  for that era on it. that propably due  to the fact that the seating arangment their or often not fixed and flexible in how they are placed. here though I would like their correlation with electrical plugs. 
 
 # modern floor plan of second floor library. 
 !<img width="1387" height="898" alt="Screenshot 2026-12-08 150338" src="https://github.com/user-attachments/assets/72ea009d-2dcb-41b1-8bf5-512b940f69fa" />
