@@ -58,36 +58,48 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 # calculating that correlation
 
-* starting out simple I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. Simply giving a yes or no if they are near or not near an electrical outlet. here is the following graph:
+* Starting out simple I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. Simply giving a yes or no if they are near or not near an electrical outlet. here is the following graph:
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Graph of ELecturcal plugs and 
+## Graph of Electrical plugs and area placement 
 | Seating type  | Near a outlet | Not Near outlet | Row Total | 
 |---|---|---|---| 
-| Closed in areas | 37 | 7 | 44 | 
-| Closed in areas | 13 | 35 | 49 |  
-| Closed in areas | 50 | 42 | 44 |  
+| Closed in Areas | 37 | 7 | 44 | 
+| Open Floor Tables | 16 | 35 | 51 |  
+| Total Column | 53 | 42 | 95 |  
+
+
+# Calculation summary 
+
+* Using a  Chi-Square test of independence, the connection between these two variables is extremely statistically significant, \(\chi^2(1) = 26.616, p < 0.0001\), meaning the difference is not due to random chance. Furthermore, Cramér’s V is \(0.54\), indicating a strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables.
+
+
+## A correction on the result 
+
+* However, one major in calculating the numbers is missing. in the electrical construction map, its has these large black lines branching off across that level. These are wiremold, and they act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, its shows a major correlation just visually with an open-ended design as it they fit almost directly within the nearest open floor tables across the whole level. However, looking just at the numbers, it shows this:  
+
+## Graph of Electrical plugs and area placement now with wiremold included
+| Seating type  | Near a outlet | Not Near outlet | Row Total | 
+|---|---|---|---| 
+| Closed in Areas | 39 | 5 | 44 | 
+| Open Floor Tables | 46 | 0 | 46 |  
+| Total Column | 50 | 42 | 92 |  
+
+# Summary of a somewhat accurate picture of the side-by-side plans together 
+
+
+* Using a  Chi-Square test of independence again, the connection between these two variables is extremely statistically significant, \(\chi^2(1) = 26.616, p < 0.0001\), meaning the difference is not due to random chance. Furthermore, Cramér’s V is \(0.54\), indicating a strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables.
+
+
+
+
+
+
+
+
+
+
+
 ## Blueprint Evidence
 | Electrical Feature | Phase 1 | Phase 2 | Phase 3 |
 |---|---|---|---|
