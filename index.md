@@ -2,7 +2,7 @@
 layout: default
 title: Blueprint Comparison by Gavin Monfils HIST 3000
 ---
-# Carleton University Library anlysis 
+# Carleton University Library analysis 
 
 ## An Archaeological Comparison of Three Building Phases
 * This project examines three blueprints and floor plans from different periods of Carleton University’s campus library.
@@ -72,7 +72,7 @@ Moving on to the second-floor layout using the 1989 blueprints, we can now exami
 
 <img width="752" height="818" alt="Screenshot 2026-12-08 140611" src="https://github.com/user-attachments/assets/55351197-ce3f-412a-bc06-ccf112467e0c" />
 
-Again, this grid-like pattern  of troughs shows up in this open space with the electrical spacing similar to that seen on the 1st floor. 
+Again, this grid like pattern  of troughs shows up in this open space with the electrical spacing similar to that seen on the 1st floor. 
 
 # finding correlation 
 
@@ -93,8 +93,8 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 ### results 
 
-• Open-floor Seating: 16 out of 51 seats have electrical access (31.4%).
-• Closed-in areas: 37 out of 44 seats have electrical access (84.1%).
+* Open-floor Seating: 16 out of 51 seats have electrical access (31.4%).
+* Closed in areas: 37 out of 44 seats have electrical access (84.1%).
 
 # Calculation summary 
 
@@ -111,7 +111,7 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 <img width="441" height="322" alt="image" src="https://github.com/user-attachments/assets/3d3eef36-7bad-4ddf-83ca-1bca1704e508" />
 
-* Furthermore, with Cramér’s V calculation being around 0.529,  it indicates a pretty strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit and where you get a plug. Simply put, closed-in areas have more   chances of having plugs near them, while open floor seating  has fewer.
+* Furthermore, with Cramér’s V calculation being around 0.529,  it indicates a pretty strong relationship: wall booths and closed in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit and where you get a plug. Simply put, closed-in areas have more   chances of having plugs near them, while open floor seating  has fewer.
 
 
 ## A correction on the result 
@@ -132,8 +132,9 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 
 ### results
-• Open-floor Seating: 51 out of 51 seats have electrical access (100%).
-• Closed-in areas: 39 out of 44 seats have electrical access (89%).
+* Open-floor Seating: 51 out of 51 seats have electrical access (100%).
+
+* Closed-in areas: 39 out of 44 seats have electrical access (89%).
 
 ## The following Formula for chi-Square
 
@@ -147,7 +148,7 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 <img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
 
 
-* A strong relationship is displayed by this calculation. Since it went up to 100 percent, all modular open floor seating now has some kind of electrical access or the ability for the library to provide it since Troughs are very modular. Cramér's V for this dropped down to 0.254. What that means is that spatial planning favoured open floor tables rather than closed-in areas or cubicles that are hard to move. Yet what is gained from this is the fact that it shows a small strength with a nearly equal status balance across the whole floor, though leaning toward the strength of open tables as they come out to 100%.
+* A strong relationship is displayed by this calculation. Since it went up to 100 percent, all modular open floor seating now has some kind of electrical access or the ability for the library to provide it since Troughs are very modular. Cramér's V for this dropped down to 0.254. What that means is that spatial planning favoured open floor tables rather than closed-in areas or cubicles that are hard to move. yet what is gained from this is the fact that it shows a small strength with a nearly equal status balance across the whole floor, though leaning toward the strength of open tables as they come out to 100%.
 
 
 ## Just looking at seating Nearby Troughs 
@@ -159,9 +160,8 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 
 ### Results 
-
-• Open-floor Seating:  50 of 51 seats have electrical access (98).
-• Closed-in areas: 35 out of 44 seats have electrical access (79.5%).
+*  Open-floor Seating:  50 of 51 seats have electrical access (98).
+*  Closed-in areas: 35 out of 44 seats have electrical access (79.5%).
 
 ## Chi-Square Calculated 
 <img width="492" height="327" alt="Screenshot 2026-12-09 195045" src="https://github.com/user-attachments/assets/ef8f054c-7783-4fef-b9c6-ec593715ffa9" />
