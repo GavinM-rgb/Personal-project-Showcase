@@ -100,7 +100,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 * However, it is best to calculate what the correlation is now with the addition of troughs. 
 
-## Graph of Electrical plugs and area placement now with wiremold included
+## Graph of Electrical plugs and area placement now with Troughs included
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 39 | 5 | 44 | 
@@ -129,9 +129,9 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 
 ## just  looking at seating Nearby Troughs 
 
-* just by looking at the seating corrlation with troughs shows a much clearer picture 
+* just by looking at the seating correlation with troughs shows a much clearer picture 
 
-## Graph of Electrical plugs and area placement now with wiremold included
+## Graph of Electrical Troughs and seating near them 
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 39 | 5 | 44 | 
