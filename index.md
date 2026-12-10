@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Blueprint Comparison by Gavin Monfils HIST 3000
+title: Blueprint Comparison - Gavin Monfils - HIST 3000
 ---
 # Carleton University Library analysis 
 
