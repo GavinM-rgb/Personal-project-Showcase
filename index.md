@@ -1,17 +1,18 @@
 ---
 layout: default
-title: Blueprint Comparison
+title: Blueprint Comparison by Gavin Monfils HIST 3000
 ---
-# Carleton University Library
+# Carleton University Library anlysis 
+
 ## An Archaeological Comparison of Three Building Phases
 * This project examines three blueprints and floor plans from different periods of Carleton University’s campus library.
 ## Research Question and Its Evolution
-* My original research question focused on the evolution of the library building. However, the research process changed a lot,as, due to the difficulty I had in the first months accessing them.
+* My original research question focused on the evolution of the library building. However, the research process changed a lot due to the difficulty I had in the first months accessing them.
 Obtaining these blueprints was difficult because it was unclear who to contact and what materials would be available. Not just the fact of what was available to me but what was in their collection mattered aswell. It will be clear from this study that they did not have all of the blueprints in their archive. As a result, my research question changed several times. Another small problem is that the prints I have access to have led to this result. I have a mix of both floor plans and construction blueprints. However, for the final research question, it will include both of these types. 
 * One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and the twenty-first century show differences in materials, drawing styles, planning systems, and the  rise of digital and formatted design.
 * However, this interpretation was mainly based on my own observations, and I was not able to conceive a way of using information I had gained from the course exercises within this idea.  I therefore narrowed my topic to a much more physically visible feature that could be compared across all three blueprints.
 ## Final Research Question
-* Focusing on the  first and second floors of the library, and mostly with analysis of the building's massive extension in 1989 (seen through the blueprints),  what does this relationship suggest about the flexibility and intended use of the library’s interior design?
+* Focusing on the  first and second floors of the library, and mostly on the analysis of the building's massive extension in 1989 (seen through the blueprints),  what does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
 
 * I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints
@@ -88,12 +89,12 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 * Starting simple, I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. I simply gave a yes or no on whether they were near an electrical outlet. Now, from what I can see, I have separated seating into two types. One being open floor seating, that being seating that exist in a open floor and are movable. The other being closed-in areas or cubicles, often either being impossible or hard to move around.    Here is the following graph:
 
 
-## Graph of Electrical plugs and area placement 
-| Seating type  | Near a  electircal acceess  | Not Near electircal acceess | Row Total | 
+## Graph of electrical plugs and area placement 
+| Seating type  | Near electrical access  | Not Near electrical access | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 37 | 7 | 44 | 
 | Open Floor seating | 16 | 35 | 51 |  
-| Total Column | 53 | 42 | 95 |  
+|  Column Total | 53 | 42 | 95 |  
 
 ### results 
 
@@ -131,12 +132,12 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 * However, it is best to calculate what the correlation is now with the addition of troughs. 
 
-## Graph of Electrical plugs and area placement now with Troughs included
-| Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
+## Graph of electrical plugs and area placement now with Troughs included
+| Seating type  | Near Near electrical access | Not Near electrical access | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 39 | 5 | 44 | 
 | Open Floor seating | 51 | 0 | 51 |  
-| Total Column | 90 | 5 | 95 |  
+| Column Total  | 90 | 5 | 95 |  
 
 ### results
 • Open-floor Seating: 51 out of 51 seats have electrical access (100%).
@@ -161,12 +162,12 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 * Just by looking at the seating correlation with troughs, it shows a much clearer picture: I want to see how much the electrical access to the electrical troughs gives open area seating electrical access.
 
-## Graph of Electrical Troughs and seating near them 
-| Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
+## Graph of electrical Troughs and seating near them 
+| Seating type  | Near electrical access | Not near electrical access | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 35 | 9 | 44 | 
 | Open Floor Tables | 50 | 1 | 51 |  
-| Total Column | 85 | 10 | 95 |  
+|  Column Total | 85 | 10 | 95 |  
 
 ### Results 
 
@@ -182,7 +183,7 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 <img width="442" height="532" alt="Screenshot 2026-12-09 195109" src="https://github.com/user-attachments/assets/be52a6c4-5466-4501-bc64-3fd37dd5d9fa" />
 
 
-* with the calculated number being 0.3, show a more moderate strength of the correlation of the placement pertaining only to troughs. Furthermore, they were deliberately put in to serve in favour of open floor Seating. 
+* With the calculated number being 0.3, show a more moderate strength of the correlation of the placement pertaining only to troughs. Furthermore, they were deliberately put in to serve in favour of open floor Seating. 
 
 
 # What does this mean?
