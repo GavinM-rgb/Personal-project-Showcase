@@ -124,7 +124,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 <img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
 
 
-* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modulare open floor tables now have some kind of eltical outlet or the abiltiy for the library to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed-in areas or cubicals that hard to move.
+* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modular open floor tables now have some kind of eltical outlet or the abiltiy for the library to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed-in areas or cubicals that hard to move. yet what is gain from this is the fact that it shows there small strength with the nearly equal stateus balcance acorss the whole floor though peering over to the strength of open tables as they come out of 100%
 
 
 ## just  looking at seating Nearby Troughs 
@@ -134,20 +134,31 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 ## Graph of Electrical Troughs and seating near them 
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
 |---|---|---|---| 
-| Closed in Areas | 39 | 5 | 44 | 
-| Open Floor Tables | 51 | 0 | 51 |  
-| Total Column | 90 | 5 | 95 |  
+| Closed in Areas | 35 | 9 | 44 | 
+| Open Floor Tables | 50 | 1 | 51 |  
+| Total Column | 85 | 10 | 95 |  
+
+# Results 
+
+## Chi-Square Calculated 
+<img width="492" height="327" alt="Screenshot 2026-12-09 195045" src="https://github.com/user-attachments/assets/ef8f054c-7783-4fef-b9c6-ec593715ffa9" />
+
+*  The calculated number now is 8.578, an increase from the previous calculation and again a correlation which exists.
+
+## Cramer's V calculated  
+<img width="442" height="532" alt="Screenshot 2026-12-09 195109" src="https://github.com/user-attachments/assets/be52a6c4-5466-4501-bc64-3fd37dd5d9fa" />
 
 
+* with the calculated number being 0.300 show a more moderate strength of the corrlation of the placement pertaining only to troughs. furthemroe they were deibelrty put in to serve in favour of open floor tables. 
 
 
-# what does this mean?
+# What does this mean?
 
 from the question I asked myself, " Using only electrical blueprints, can I see what type of design was for the second floor libary extension. from looking at 1960s bluepirnts of the orginal building I saw more open areas having more plug in a obsravation level. now again just by looking at the plans of the 1989 blueprint and the modern layout, if you layed the two images together, the image seems to show a very smart layout of how eltrical is placed and with including the troughs in the part of the building they are heavily correlated with the open tables. With use of calculations of what is near and what is not near one of these troughs it shows that most these open tables are close to them which equal to 100% of all of them. 
 
 ## what is to be gotten out of this
 
-* from open tables in the libarary being movable around easily and modular in their design and with the trough system being very module in setting up etircal, their seems to be a connection to shows that the designer or planner of the libary and speifcally the 2nd extension want it to be much more open and accessible and modular in its design. 
+* from open tables in the libarary being movable around easily and modular in their design and with the trough system being very module in setting up etircal, their seems to be a connection to shows that the designer or planner of the libary and specifically the 2nd extension want it to be much more open and accessible and modular in its design. 
 
 
 
