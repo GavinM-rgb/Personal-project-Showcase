@@ -192,3 +192,6 @@ From the question I asked myself, " Using only electrical blueprints, can I see 
 * It has been very hard for me to gain something out of these  calculations, as the differences seen in each result are so minuscule. The fact is that, from my understanding of electrical design codes and rules, electricity is spaced out quite well. Again, I tried to use only the blueprints themselves, with some caveats (such as the fact of information given to me by archvial staff from Carleton) to understand and figure out the correlation between electrical access and seating.
 * It is also crucial that the given numbers I had gained and used in these calculations possibly and most likely have faults in what is counted and what is not. I did the counting myself, of course, so I come to my own perspective on this, which comes into play how accurate it is
 * It is important to remember that  there is a lot of missing context and information not included. The resulting conclusion I came up with, that  being the purpose the level was designed for, comes out of that context. The missing information alone may show otherwise what the purpose and correlation I had shown here as false or likewise as boosting my argument. 
+
+
+## Thank you for your time. 
