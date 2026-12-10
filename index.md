@@ -89,7 +89,7 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 * Starting simple, I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. I simply gave a yes or no on whether they were near an electrical outlet. Now, from what I can see, I have separated seating into two types. One being open floor seating, that being seating that exist in a open floor and are movable. The other being closed-in areas or cubicles, often either being impossible or hard to move around.    Here is the following graph:
 
 
-<img width="384" height="121" alt="real 1 " src="https://github.com/user-attachments/assets/6b9174a0-ec4b-4a84-95a1-2c18b9c427ab" />
+# <img width="384" height="121" alt="real 1 " src="https://github.com/user-attachments/assets/6b9174a0-ec4b-4a84-95a1-2c18b9c427ab" />
 
 ### results 
 
