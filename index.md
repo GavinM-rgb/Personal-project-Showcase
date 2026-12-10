@@ -149,7 +149,7 @@ Again, this grid-like pattern shows up in this open space with the electical spa
 <img width="442" height="532" alt="Screenshot 2026-12-09 195109" src="https://github.com/user-attachments/assets/be52a6c4-5466-4501-bc64-3fd37dd5d9fa" />
 
 
-* with the calculated number being 0.300 show a more moderate strength of the corrlation of the placement pertaining only to troughs. furthemroe they were deibelrty put in to serve in favour of open floor tables. 
+* with the calculated number being 0.3 show a more moderate strength of the corrlation of the placement pertaining only to troughs. furthemroe they were deibelrty put in to serve in favour of open floor tables. 
 
 
 # What does this mean?
