@@ -89,12 +89,7 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 * Starting simple, I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. I simply gave a yes or no on whether they were near an electrical outlet. Now, from what I can see, I have separated seating into two types. One being open floor seating, that being seating that exist in a open floor and are movable. The other being closed-in areas or cubicles, often either being impossible or hard to move around.    Here is the following graph:
 
 
-## Graph of electrical plugs and area placement 
-| Seating type  | Near electrical access  | Not Near electrical access | Row Total | 
-|---|---|---|---| 
-| Closed in Areas | 37 | 7 | 44 | 
-| Open Floor seating | 16 | 35 | 51 |  
-|  Column Total | 53 | 42 | 95 |  
+<img width="384" height="121" alt="real 1 " src="https://github.com/user-attachments/assets/6b9174a0-ec4b-4a84-95a1-2c18b9c427ab" />
 
 ### results 
 
@@ -132,12 +127,9 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 * However, it is best to calculate what the correlation is now with the addition of troughs. 
 
-## Graph of electrical plugs and area placement now with Troughs included
-| Seating type  | Near Near electrical access | Not Near electrical access | Row Total | 
-|---|---|---|---| 
-| Closed in Areas | 39 | 5 | 44 | 
-| Open Floor seating | 51 | 0 | 51 |  
-| Column Total  | 90 | 5 | 95 |  
+
+<img width="428" height="128" alt="Real 2 " src="https://github.com/user-attachments/assets/2f05c138-373c-4dc3-b59b-bae76dd33c9e" />
+
 
 ### results
 • Open-floor Seating: 51 out of 51 seats have electrical access (100%).
@@ -160,14 +152,11 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 ## Just looking at seating Nearby Troughs 
 
-* Just by looking at the seating correlation with troughs, it shows a much clearer picture: I want to see how much the electrical access to the electrical troughs gives open area seating electrical access.
+* Just by looking at the seating correlation with and only troughs, it shows a much clearer picture: I want to see how much the electrical access to the electrical troughs gives open area seating electrical access.
 
-## Graph of electrical Troughs and seating near them 
-| Seating type  | Near electrical access | Not near electrical access | Row Total | 
-|---|---|---|---| 
-| Closed in Areas | 35 | 9 | 44 | 
-| Open Floor Tables | 50 | 1 | 51 |  
-|  Column Total | 85 | 10 | 95 |  
+
+<img width="395" height="118" alt="Real 3 " src="https://github.com/user-attachments/assets/89b1778e-270f-4c0b-b72f-95343d87e73d" />
+
 
 ### Results 
 
