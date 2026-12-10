@@ -4,50 +4,74 @@ title: Blueprint Comparison
 ---
 # Carleton University Library
 ## An Archaeological Comparison of Three Building Phases
-* This project examines three blueprints and floor plans from different periods of Carleton University’s campus library. Rather than focusing only on how the building changed, this project studies how the blueprints themselves represent changing approaches to architectural planning and electrical design.
+* This project examines three blueprints and floor plans from different periods of Carleton University’s campus library.
 ## Research Question and Its Evolution
-* My original research question focused on the evolution of the library building. However, the research process changed as I learned more about the available blueprints and the challenges of accessing them.
-Obtaining the blueprints was difficult because it was unclear who to contact and what materials would be available. As a result, my research question changed several times.
-One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and the twenty-first century show differences in materials, drawing styles, planning systems, and the development of digital design.
-* However, this interpretation was mainly based on my own observations. I also realized that it did not fit well with the course exercises I needed to complete. I therefore narrowed my topic to a specific feature that could be compared across all three blueprints.
-Another small problem is of which of the prints I have access to had led to this result. I have mix up of both floor plans and construction blueprints. However, for the final research question it will include both of these types. 
+* My original research question focused on the evolution of the library building. However, the research process changed a lot,as, due to the difficulty I had in the first months accessing them.
+Obtaining these blueprints was difficult because it was unclear who to contact and what materials would be available. Not just the fact of what was available to me but what was in their collection mattered aswell. It will be clear from this study that they did not have all of the blueprints in their archive. As a result, my research question changed several times. Another small problem is that the prints I have access to have led to this result. I have a mix of both floor plans and construction blueprints. However, for the final research question, it will include both of these types. 
+* One possible direction was to study the evolution of blueprint styles. The blueprints from the 1960s, 1980s, and the twenty-first century show differences in materials, drawing styles, planning systems, and the  rise of digital and formatted design.
+* However, this interpretation was mainly based on my own observations, and I was not able to conceive a way of using information I had gained from the course exercises within this idea.  I therefore narrowed my topic to a much more physically visible feature that could be compared across all three blueprints.
 ## Final Research Question
-* Focusing on the second floor of the library, What does this relationship suggest about the flexibility and intended use of the library’s interior design?
+* Focusing on the  first and second floors of the library, and mostly with analysis of the building's massive extension in 1989 (seen through the blueprints),  what does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
-I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints. I will then examine whether these features appear to be connected to desks, seating areas, study spaces, walls, or pathways.
-Because blueprints show planned designs rather than every change that actually occurred, my interpretations will be presented as possibilities rather than confirmed facts.
-* the goal way to only be using the blueprints that I had received in order to find out if my Question is true or not. 
+
+* I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints
+* I will then examine whether these features appear to be connected to seating access
+* Seeing if they are corrlated with a more open design with it leaning towards closed-in areas or hard-to-remove seating or if it leans towards a more flexible and open space design with seating.
+* I am trying only to use the Blueprints to understand this question. 
+
+
+# Possible Goal?
+* The goal is to only use the blueprints that I had received in order to find out if my Question is true or not: whether the architectural design of the extension was to be a much more modular and open design. 
+
+
+
+
+## Notes to be concerned about and be wary of
+* Because blueprints show planned designs rather than every change that actually occurred, my interpretations will be presented as possibilities rather than confirmed facts.
+* I AM missing information due to the amount of access I have to the blueprints, as mentioned, and there are holes in what I have
+* Though calculations are used, human error is possibly in the mix. The numbers to do these calculations are coming from my own observations, so take that as is. 
 
 
 ## legend 
-* An important understanding of how outlets are displayed is important to understand how they are on blueprints. The following legend has are the basic electrical outlet circles that would show where they are on that blueprint:  
+* An important understanding of how electrical mapping is displayed is important to understand how they are on blueprints. The following legend has are the basic electrical outlet circles that would show where they are on that blueprint:  
 <img width="116" height="230" alt="Screenshot 2026-12-08 122520" src="https://github.com/user-attachments/assets/cb253b25-4249-4bab-ad6e-fe7cd00fcd2d" />
 
+### Important disclaimer 
 * Now, these are really the standard setup of blueprints using the standard use of CAD format (the standard blueprint system). This way, anyone viewing this through this format has a standard understanding of what is represented.
 
 
 ## Oldest Blueprint 
-* The reason why I showcase the electrical of the 1st floor is that, out of the tunnel level of the library, it is due to its connection with the oldest set of blueprints I had access  to. These blueprints from the 1960s are quite different from the rest of the data I have. Firstly, the fact that it is not made in the  CAD format, means that the electrical legend does not necessarily work aswell as it would for the others. But from what can be gathered from what is described on the print, the filled-in black circles as the outlets. Getting out of this, it seems that traditional way of displaying outlets is through the use of a small circle. Furthermore, though the focus is on the second floor,Because a second-floor electrical plan from this period was unavailable, the 1960s first-floor plan can only provide contextual information. It cannot establish the electrical arrangement of the second floor.  
+* The reason why I showcase the electrical outline of the 1st floor is not only because it marked the beginning of my development of a question surrounding electricity and intentionality within interior design, but also because of its connection to the oldest set of blueprints I had access to. These blueprints from the 1960s are quite different from the rest of the data I have. Firstly, the fact that they are not in CAD format means that the electrical legend does not necessarily function as well as it does for the others. However, from what can be gathered from the descriptions on the print, the filled-in black circles represent the outlets. From this, it seems that the traditional way of displaying outlets is through the use of a small circle. Furthermore, although the focus is on the second floor, a second-floor electrical plan from this period was unavailable, and the 1989 blueprints do not display the old electrical map of the older side of the library building. Therefore, the 1960s first-floor plan can only provide contextual information.
 
-#
 <img width="622" height="415" alt="Screenshot 2026-12-08 130503" src="https://github.com/user-attachments/assets/72c2295e-693d-4df6-9ad0-61ebd7923292" />
 
-* Though, again, a very much branch off of what is the main focus, two things can be established from the print. The first is where the outlets are. Though a lot of these outlets are said to be removed on the print it does show a consrieable amount in the most open space in that level. A considerable correlation to which later one shows that electrical placement of them within seating arrangements and study areas to which are open. Secondly, a little more speculative is the fact of the lack of outlets in the level itself. this is combined with the new placements of the new and to-be-removed outlets that make up the level.
+* Though, again, this is very much a branch off from the main focus, two things can be established from the print. The first is the location of the outlets. Although many of these outlets are marked as being removed on the print, it still shows a considerable number located within the most open space on that level. This shows a considerable correlation with later plans, which demonstrate the placement of electrical outlets within open seating arrangements and study areas. Secondly, and a little more speculatively, is the apparent lack of outlets and electrical wiring throughout the level itself, as seen in later blueprints showing the extension, where much more electrical infrastructure is present. This is further emphasized by the new placements of outlets, alongside those marked for removal, which together make up the electrical layout of the level.
+* One important idea that relates to the correlation between electricity and space is the presence of these black lines. These are displayed as wire moulds, which act as a somewhat modular system for distributing electricity. They consist of metal-plated wiring that can be seen running along the walls.
+
+
+
+# the 1989 extension for floor 1 
+
 * The following extension plan of level 1 of the build in 1989 shows the following:
 
-#
+
 <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/20d5c74c-49da-44de-a6d1-4e2012fc0a5f" />
 
-* What is shown clearly of this expansion was not only a massive undertaking of electrical setup of outlets and wire placement across that level to which was not seen in the orginal 1960s building blueprints. furthemore, the connection that the elctical placement has been shown to be in the placement of open spaces. Here it seems that most of the extension of 1st floor was done to have massive open. But nonetheless, this continuity is still seen in how it is made
+* What is clearly shown through this expansion is not only the massive undertaking of electrical installation, including outlets and wiring placement across the level, which was not seen in the original 1960s building blueprints in any fashion, but also the connection between electrical placement and the organization of open spaces. Here, it seems that much of the first-floor extension was designed to create a large, open area. Nonetheless, this continuity is still evident in how the electrical layout is arranged throughout the space.
+* Again, we see these black lines running across the level, branching out like a ribcage. These are labelled as troughs, which are very important to this discussion. Troughs are much more modular than wire moulds and, most importantly, require intentional placement. This is due to the fact that they are often installed beneath the flooring of the building. As a result, their placement suggests a significant degree of preplanning within the deeper-rooted design of the building.
+
+
 
 ## Second Floor blueprints 
 
-* Moving on with the second floor layout and with 1989 blueprints. With the establishment made  that open space has a correlation with the placement of electrical outlets, can that be seen in the second floor? Here is the following second floor consturction plan:
+Moving on to the second-floor layout using the 1989 blueprints, we can now examine whether the previously established correlation between open spaces and the placement of electrical  can also be seen on this level. With that in mind, the following is the second-floor construction plan:
+
+
 
 
 <img width="752" height="818" alt="Screenshot 2026-12-08 140611" src="https://github.com/user-attachments/assets/55351197-ce3f-412a-bc06-ccf112467e0c" />
 
-Again, this grid-like pattern shows up in this open space with the electical spacing similar to the on seen in the 1st floor. 
+Again, this grid-like pattern  of troughs shows up in this open space with the electrical spacing similar to that seen on the 1st floor. 
 
 # finding correlation 
 
