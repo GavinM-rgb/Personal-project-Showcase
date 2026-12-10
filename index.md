@@ -14,9 +14,9 @@ Obtaining these blueprints was difficult because it was unclear who to contact a
 * Focusing on the  first and second floors of the library, and mostly on the analysis of the building's massive extension in 1989 (seen through the blueprints),  what does this relationship suggest about the flexibility and intended use of the library’s interior design?
 # Method
 
-* I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints
-* I will then examine whether these features appear to be connected to seating access
-* Seeing if they are correlated with a more open design with it leaning towards closed-in areas or hard-to-remove seating or if it leans towards a more flexible and open space design with seating.
+* I will compare the electrical symbols, outlets, or any type of wire in this analysis.  
+* I will then examine whether these things appear to be connected to seating access
+* Seeing if they are correlated with a less open design, with it leaning towards closed-in areas/hard-to-remove seating or if it leans towards a more flexible and open space design with seating.
 * I am trying only to use the Blueprints to understand this question. 
 
 
@@ -142,7 +142,7 @@ Again, this grid like pattern  of troughs shows up in this open space with the e
 
 <img width="407" height="210" alt="Screenshot 2026-12-09 115627" src="https://github.com/user-attachments/assets/eed2e3e8-bf53-456d-b18a-10b03420acd8" />
 
-* Using a Chi-Square test again, the connection calculated was 6.117. It again shows correlation, but now a lot less. This is due to the fact that it had switched from favouring closed-in areas having electrical access to the opposite way around, although it was slightly less, now.
+* Using a Chi-Square test again, it seems the connection calculated was 6.117. It again shows correlation, but now a lot less. This is due to the fact that it had switched from favouring closed-in areas having electrical access to the opposite way around, although it was slightly less, now.
 
 
 ## The following Formula for Cramer's V
