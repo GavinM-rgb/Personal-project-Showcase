@@ -58,7 +58,7 @@ Obtaining these blueprints was difficult because it was unclear who to contact a
 <img width="563" height="671" alt="Screenshot 2026-12-08 133037" src="https://github.com/user-attachments/assets/20d5c74c-49da-44de-a6d1-4e2012fc0a5f" />
 
 * What is clearly shown through this expansion is not only the massive undertaking of electrical installation, including outlets and wiring placement across the level, which was not seen in the original 1960s building blueprints in any fashion, but also the connection between electrical placement and the organization of open spaces. Here, it seems that much of the first-floor extension was designed to create a large, open area. Nonetheless, this continuity is still evident in how the electrical layout is arranged throughout the space.
-* Again, we see these black lines running across the level, branching out like a ribcage. These are labelled as troughs, which are very important to this discussion. Troughs are much more modular than wire moulds and, most importantly, require intentional placement. This is due to the fact that they are often installed beneath the flooring of the building. As a result, their placement suggests a significant degree of preplanning within the deeper-rooted design of the building.
+* Again, we see these black lines running across the level, branching out like a ribcage. These are labelled as troughs, which are very important to this discussion. Firstly, I had thought they were wire molds as they resemble the previous wire molds depicted in that blueprint from the 1960s;  Troughs are much more modular than wire moulds and, most importantly, require intentional placement. This is due to the fact that they are often installed beneath the flooring of the building. As a result, their placement suggests a significant degree of preplanning within the deeper-rooted design of the building.
 
 
 
@@ -75,7 +75,9 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 # finding correlation 
 
-* Now what I did was a comparison at first between the this electrical blueprint within the extension building on the second with the newest modern floor plan of that said area. Now a person could see the fault of comparison between a construction plan made in the 1980s to a floor plan made just in 2024. Well, as I have been told by the staff who gave me access to these prints, they said that the construction plan in the 1980s was one of the latest big renovations of the building in terms of structure and layout, meaning that somewhat minimal change is seen. again I would have loved to use the consturction building plans only for 1980s but there seems to be no plans for seating or any type of furinture  for that era on it. that propably due  to the fact that the seating arangment their or often not fixed and flexible in how they are placed. here though, I would like their correlation with electrical plugs. 
+* What I did first  was make a comparison between the electrical blueprint of the extension building from 1989 and the newest, modern floor plan of that same area from 2024. One could point out a flaw in comparing a construction plan from the 1980s to a floor plan made in 2024. Firstly, however, as I was told by the staff who gave me access to these prints, the construction plan from 1989 represented one of the latest major renovations of the building in terms of its structure and layout, meaning that relatively minimal changes have been made since then.
+* Furthermore, I would have loved to use only the construction plans from the 1980s, but there do not seem to be any prints from that 1989 collection  showing seating arrangements or any type of furniture map. Therefore, I will compare the 2024 floor plan side by side with the 1989 electrical construction blueprint, as it is the only way to go forward with this idea. This "idea" being correlation of electricity and seating arrangement   
+
 
 # modern floor plan of the second-floor library. 
 <img width="1387" height="898" alt="Screenshot 2026-12-08 150338" src="https://github.com/user-attachments/assets/72ea009d-2dcb-41b1-8bf5-512b940f69fa" />
@@ -83,16 +85,20 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 # calculating that correlation
 
-* Starting out simple, I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. Simply giving a yes or no if they are near or not near an electrical outlet. Here is the following graph:
+* Starting simple, I had simply compared the outlets marked off in the construction plan with seating on the modern floor plan. I simply gave a yes or no on whether they were near an electrical outlet. Now, from what I can see, I have separated seating into two types. One being open floor seating, that being seating that exist in a open floor and are movable. The other being closed-in areas or cubicles, often either being impossible or hard to move around.    Here is the following graph:
 
 
 ## Graph of Electrical plugs and area placement 
 | Seating type  | Near a  electircal acceess  | Not Near electircal acceess | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 37 | 7 | 44 | 
-| Open Floor Tables | 16 | 35 | 51 |  
+| Open Floor seating | 16 | 35 | 51 |  
 | Total Column | 53 | 42 | 95 |  
 
+### results 
+
+• Open-floor Seating: 16 out of 51 seats have electrical access (31.4%).
+• Closed-in areas: 37 out of 44 seats have electrical access (84.1%).
 
 # Calculation summary 
 
@@ -101,7 +107,7 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 <img width="415" height="192" alt="Screenshot 2026-12-09 112720" src="https://github.com/user-attachments/assets/9f469612-6163-4eee-a79c-01f3c75cc433" />
 
-* Using a  Chi-Square test of independence, the connection between these two variables is extremely statistically significant;  in calculation, it equals to X(2) 26.616. 12 is how many more they have than expected if split evenly but closed-in areas have 21 more outlets than open floor tables
+* Using a  Chi-Square test of independence, the connection between these two variables is extremely statistically significant;  in calculation, it equals to X(2) 26.616. Correlation being that, yes, seating type and proximity to electrical outlets are not independent of one another and by the numbers counted, and it is fair to say that those in areas have more access to them.
 
 
 
@@ -109,19 +115,19 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 
 <img width="441" height="322" alt="image" src="https://github.com/user-attachments/assets/3d3eef36-7bad-4ddf-83ca-1bca1704e508" />
 
-* Furthermore, Cramér’s V is 0.529, indicating a strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit decised where you get you are plug. simpley put closed in areas being that of cubicals or hard to move seating had more chances of have plugs near them while floor tables and moving them around had fewer.
+* Furthermore, with Cramér’s V calculation being around 0.529,  it indicates a pretty strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables. Proving a big gap between where you sit and where you get a plug. Simply put, closed-in areas have more   chances of having plugs near them, while open floor seating  has fewer.
 
 
 ## A correction on the result 
 
-* However, one major in calculating the numbers is missing. In the electrical construction map, it has these large black lines branching off across that level. These are Troughs. Firstly, I had thought they were wire molds as they resemble the previous wire molds depicted in that blueprint from the 1960s; however, what is described on the piece of paper shows that these are troughs which are often placed underneath the floor concrete, having to be specifically planned out where they go.  These act as very easy, quick-change modules for setting up electrical lines. Laying out how these lines are placed on the map, it shows a major correlation just visually with an open-ended design as they fit almost directly within the nearest open floor tables across the whole level.
+* However, one major factor in calculating the numbers is missing. In the electrical construction map, I had mentioned troughs. What is described on the piece of paper (both on the 1st-floor and 2nd-floor 1989 extension construction maps) shows again their purpose and where they went. I had an idea: just by looking at the two plans from 1989 and 2024 and laying out how these lines are placed on the map, it shows a major correlation just visually with an open-ended design, as they fit almost directly within the nearest  open Seating across the whole level.
 
 
-## A somewhat accurate display of these troughs on the new 2024 floor plan
+## A somewhat accurate display of these electrical troughs on the new 2024 floor plan
 
 <img width="323" height="329" alt="Screenshot 2026-12-09 125507" src="https://github.com/user-attachments/assets/2c38c0da-818c-4423-8543-abcd13c44ccd" />
 
-* just by looking at this, it can be seen that the branches of the troughs appear to be in close relation with the open seating arrangements 
+* Just by looking at this, it can be seen that the branches of the troughs appear to be in close relation to the open seating arrangements 
 
 * However, it is best to calculate what the correlation is now with the addition of troughs. 
 
@@ -129,19 +135,18 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
 |---|---|---|---| 
 | Closed in Areas | 39 | 5 | 44 | 
-| Open Floor Tables | 51 | 0 | 51 |  
+| Open Floor seating | 51 | 0 | 51 |  
 | Total Column | 90 | 5 | 95 |  
 
-# Summary of a somewhat accurate picture of the side-by-side plans together 
-
-
+### results
+• Open-floor Seating: 51 out of 51 seats have electrical access (100%).
+• Closed-in areas: 39 out of 44 seats have electrical access (89%).
 
 ## The following Formula for chi-Square
 
 <img width="407" height="210" alt="Screenshot 2026-12-09 115627" src="https://github.com/user-attachments/assets/eed2e3e8-bf53-456d-b18a-10b03420acd8" />
 
-* Using a  Chi-Square test of independence again, the connection  calculated was 6.117, meaning it had dropped significantly to which shows that outlet management is nearly equal to each other  
-
+* Using a Chi-Square test again, the connection calculated was 6.117. It again shows correlation, but now a lot less. This is due to the fact that it had switched from favouring closed-in areas having electrical access to the opposite way around, although it was slightly less, now.
 
 
 ## The following Formula for Cramer's V
@@ -149,12 +154,12 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 <img width="305" height="296" alt="Screenshot " src="https://github.com/user-attachments/assets/e40b449d-0a74-4648-9218-10c7edf3113a" />
 
 
-* A strong relationship: wall booths and closed-in study areas are much more likely to be near a plug than open floor tables since it went up by 100 percent of all modular open floor tables now have some kind of eltical outlet or the abiltiy for the library to make it out it.  When calculating Cramer's V for this, it had dropped down to 0.254. what that means is that eltial planning favoured open floor tables rather than closed-in areas or cubicals that hard to move. yet what is gain from this is the fact that it shows there small strength with the nearly equal stateus balcance acorss the whole floor though peering over to the strength of open tables as they come out of 100%
+* A strong relationship is displayed by this calculation. Since it went up to 100 percent, all modular open floor seating now has some kind of electrical access or the ability for the library to provide it since Troughs are very modular. Cramér's V for this dropped down to 0.254. What that means is that spatial planning favoured open floor tables rather than closed-in areas or cubicles that are hard to move. Yet what is gained from this is the fact that it shows a small strength with a nearly equal status balance across the whole floor, though leaning toward the strength of open tables as they come out to 100%.
 
 
-## just  looking at seating Nearby Troughs 
+## Just looking at seating Nearby Troughs 
 
-* just by looking at the seating correlation with troughs shows a much clearer picture 
+* Just by looking at the seating correlation with troughs, it shows a much clearer picture: I want to see how much the electrical access to the electrical troughs gives open area seating electrical access.
 
 ## Graph of Electrical Troughs and seating near them 
 | Seating type  | Near electircal acceess | Not Near electircal acceess | Row Total | 
@@ -163,7 +168,10 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 | Open Floor Tables | 50 | 1 | 51 |  
 | Total Column | 85 | 10 | 95 |  
 
-# Results 
+### Results 
+
+• Open-floor Seating:  50 of 51 seats have electrical access (98).
+• Closed-in areas: 35 out of 44 seats have electrical access (79.5%).
 
 ## Chi-Square Calculated 
 <img width="492" height="327" alt="Screenshot 2026-12-09 195045" src="https://github.com/user-attachments/assets/ef8f054c-7783-4fef-b9c6-ec593715ffa9" />
@@ -174,20 +182,23 @@ Again, this grid-like pattern  of troughs shows up in this open space with the e
 <img width="442" height="532" alt="Screenshot 2026-12-09 195109" src="https://github.com/user-attachments/assets/be52a6c4-5466-4501-bc64-3fd37dd5d9fa" />
 
 
-* with the calculated number being 0.3 show a more moderate strength of the corrlation of the placement pertaining only to troughs. furthemroe they were deibelrty put in to serve in favour of open floor tables. 
+* with the calculated number being 0.3, show a more moderate strength of the correlation of the placement pertaining only to troughs. Furthermore, they were deliberately put in to serve in favour of open floor Seating. 
 
 
 # What does this mean?
 
-from the question I asked myself, " Using only electrical blueprints, can I see what type of design was for the second floor libary extension. from looking at 1960s bluepirnts of the orginal building I saw more open areas having more plug in a obsravation level. now again just by looking at the plans of the 1989 blueprint and the modern layout, if you layed the two images together, the image seems to show a very smart layout of how eltrical is placed and with including the troughs in the part of the building they are heavily correlated with the open tables. With use of calculations of what is near and what is not near one of these troughs it shows that most these open tables are close to them which equal to 100% of all of them. 
-
-## what is to be gotten out of this
-
-* from open tables in the libarary being movable around easily and modular in their design and with the trough system being very module in setting up etircal, their seems to be a connection to shows that the designer or planner of the libary and specifically the 2nd extension want it to be much more open and accessible and modular in its design. 
+From the question I asked myself, " Using only electrical blueprints, can I see what type of design was for the second-floor library extension. From looking at 1960s blueprints of the original building, I saw more open areas having more plugs on an observational level. Now again, just by looking at the plans of the 1989 blueprint and the modern layout, if you laid the two images together, the image seems to show a very smart layout of how electrical is placed, and by focusing just on that part of the building, they are heavily correlated with the open Seating. With the use of calculations of what is near and what is not near one of these troughs, it shows that most of these open tables are close to them, which equals almost 100% of all of them.
 
 
+## What is to be gotten out of this
+
+* From open tables in the library being movable around easily and modular in their design, and with the trough system being very modular in setting up electrical, there seems to be a connection that shows that the designer or planner of the library—and specifically the 2nd extension—wanted it to be much more open, accessible, and modular in its design.
 
 
 
-- Add the source and date for Blueprint 2.
-- Add the source and date for Blueprint 3.
+
+## Final Thoughts
+
+* It has been very hard for me to gain something out of these  calculations, as the differences seen in each result are so minuscule. The fact is that, from my understanding of electrical design codes and rules, electricity is spaced out quite well. Again, I tried to use only the blueprints themselves, with some caveats (such as the fact of information given to me by archvial staff from Carleton) to understand and figure out the correlation between electrical access and seating.
+* It is also crucial that the given numbers I had gained and used in these calculations possibly and most likely have faults in what is counted and what is not. I did the counting myself, of course, so I come to my own perspective on this, which comes into play how accurate it is
+* It is important to remember that  there is a lot of missing context and information not included. The resulting conclusion I came up with, that  being the purpose the level was designed for, comes out of that context. The missing information alone may show otherwise what the purpose and correlation I had shown here as false or likewise as boosting my argument. 
