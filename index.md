@@ -17,7 +17,7 @@ Obtaining these blueprints was difficult because it was unclear who to contact a
 
 * I will compare the electrical symbols, outlets, lighting fixtures, switches, and other electrical features shown on the second-floor blueprints
 * I will then examine whether these features appear to be connected to seating access
-* Seeing if they are corrlated with a more open design with it leaning towards closed-in areas or hard-to-remove seating or if it leans towards a more flexible and open space design with seating.
+* Seeing if they are correlated with a more open design with it leaning towards closed-in areas or hard-to-remove seating or if it leans towards a more flexible and open space design with seating.
 * I am trying only to use the Blueprints to understand this question. 
 
 
@@ -160,7 +160,7 @@ Again, this grid like pattern  of troughs shows up in this open space with the e
 
 
 ### Results 
-*  Open-floor Seating:  50 of 51 seats have electrical access (98).
+*  Open-floor Seating:  50 of 51 seats have electrical access (98%).
 *  Closed-in areas: 35 out of 44 seats have electrical access (79.5%).
 
 ## Chi-Square Calculated 
@@ -177,12 +177,13 @@ Again, this grid like pattern  of troughs shows up in this open space with the e
 
 # What does this mean?
 
-From the question I asked myself, " Using only electrical blueprints, can I see what type of design was for the second-floor library extension. From looking at 1960s blueprints of the original building, I saw more open areas having more plugs on an observational level. Now again, just by looking at the plans of the 1989 blueprint and the modern layout, if you laid the two images together, the image seems to show a very smart layout of how electrical is placed, and by focusing just on that part of the building, they are heavily correlated with the open Seating. With the use of calculations of what is near and what is not near one of these troughs, it shows that most of these open tables are close to them, which equals almost 100% of all of them.
+From the question I asked myself, " Using only electrical blueprints, can I see what type of design was for the second-floor library extension. From looking at 1960s blueprints of the original building, I saw more open areas having more plugs on an observational level. Now again, just by looking at the plans of the 1989 blueprint and the modern layout, if you laid the two images together, the image seems to show a very smart layout of how electrical is placed, and by focusing just on that part of the building, they are heavily correlated with the open Seating. With the use of calculations of what is near and what is not near one of these troughs, it shows that most of these open tables are close to them, which equals 98% (or 100% when combined with outlets.
 
 
 ## What is to be gotten out of this
 
 * From open tables in the library being movable around easily and modular in their design, and with the trough system being very modular in setting up electrical, there seems to be a connection that shows that the designer or planner of the library—and specifically the 2nd extension—wanted it to be much more open, accessible, and modular in its design.
+* In simple conclusion of what I am saying. Through  electrical Troughs, which are very modular in their purpose, they correlate well with open Area seating, which, in a logical leap, suggests that the designer of the building, more specifically the level 2 extension, built with modularity and openness in  mind 
 
 
 
