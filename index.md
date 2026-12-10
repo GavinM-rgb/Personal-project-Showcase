@@ -22,7 +22,8 @@ Because blueprints show planned designs rather than every change that actually o
 ## legend 
 * An important understanding of how outlets are displayed is important to understand how they are on blueprints. The following legend has are the basic electrical outlet circles that would show where they are on that blueprint:  
 <img width="116" height="230" alt="Screenshot 2026-12-08 122520" src="https://github.com/user-attachments/assets/cb253b25-4249-4bab-ad6e-fe7cd00fcd2d" />
-* now, these are really the standard setup of blueprints using the standard use of CAD format (the standard blueprint system). This way, anyone viewing this through this format has a standard understanding of what is represented.
+
+* Now, these are really the standard setup of blueprints using the standard use of CAD format (the standard blueprint system). This way, anyone viewing this through this format has a standard understanding of what is represented.
 
 
 ## Oldest Blueprint 
